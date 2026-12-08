@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#041b1a"/>
+      <stop offset="55%" stop-color="#062925"/>
+      <stop offset="100%" stop-color="#083630"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bgGrad)"/>
+  <polygon fill="#08332e" opacity="0.85" points="0,540 260,390 540,490 860,310 1190,450 1440,330 1600,400 1600,900 0,900"/>
+  <polygon fill="#0b423b" opacity="0.8" points="0,640 210,520 490,610 780,430 1090,560 1370,440 1600,520 1600,900 0,900"/>
+  <polygon fill="#0e5249" opacity="0.72" points="0,730 320,610 640,700 960,550 1280,665 1600,565 1600,900 0,900"/>
+  <polygon fill="#116156" opacity="0.55" points="0,815 390,715 740,790 1120,680 1410,760 1600,705 1600,900 0,900"/>
+</svg>

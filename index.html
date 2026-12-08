@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chengzhen Zhang (张城祯) | Embodied Robotics &amp; Force Control</title>
+  <meta name="description" content="Chengzhen Zhang — Undergraduate researcher in Electronics and Computer Engineering at Shenzhen MSU-BIT University. Embodied Robotics, 7-DoF Force Control, Mechanical DFM, Sim-to-Real, and Edge AI." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-lang="en">
+  <!-- Sticky Top Header (HugoBlox Academic Style) -->
+  <header class="site-header">
+    <div class="navbar">
+      <a href="#about" class="nav-brand">Chengzhen Zhang <span class="cn">张城祯</span></a>
+
+      <nav class="nav-center" aria-label="Main Navigation">
+        <a href="#about"><span data-en>About Me</span><span data-zh>关于我</span></a>
+        <a href="#skills"><span data-en>Skills</span><span data-zh>技术栈</span></a>
+        <a href="#experience"><span data-en>Experience</span><span data-zh>科研与履历</span></a>
+        <a href="#publications"><span data-en>Patents &amp; Research</span><span data-zh>专利与论文</span></a>
+        <a href="#projects"><span data-en>Projects</span><span data-zh>代表项目</span></a>
+        <a href="#honors"><span data-en>Honors</span><span data-zh>竞赛荣誉</span></a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="searchToggle" title="Search (Ctrl+K)" aria-label="Search site">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button type="button" class="icon-btn" id="themeToggle" title="Toggle Dark/Light Mode" aria-label="Toggle theme">
+          <svg id="iconMoon" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg id="iconSun" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg>
+        </button>
+        <button type="button" class="lang-pill" id="langToggle">中文</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section (HugoBlox Biography-3 Stacked-Peaks Banner) -->
+  <section class="hero-section" id="about">
+    <div class="hero-grid">
+      <!-- Left Profile Column -->
+      <div class="profile-col">
+        <div class="avatar-wrap">
+          <img class="avatar-img" src="assets/images/avatar.jpg" alt="Chengzhen Zhang" />
+          <span class="avatar-badge" title="Embodied Robotics &amp; Control">🦾</span>
+        </div>
+        <h2 class="profile-name">Chengzhen Zhang</h2>
+        <div class="profile-cn">张城祯</div>
+        <p class="profile-role">
+          <span data-en>Embodied Robotics · Force Control &amp; Edge AI</span>
+          <span data-zh>具身机器人 · 柔顺力控 · 端侧智能</span>
+        </p>
+        <p class="profile-org">Shenzhen MSU-BIT University</p>
+
+        <ul class="network-icons" aria-label="Contact and Profiles">
+          <li>
+            <a href="mailto:1120230544@smbu.edu.cn" title="Email: 1120230544@smbu.edu.cn" aria-label="Email">
+              <svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/billyzcccz" target="_blank" rel="noopener" title="GitHub (@billyzcccz)" aria-label="GitHub">
+              <svg width="19" height="19" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.05 11.05 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="assets/files/Chengzhen_Zhang_Portfolio.pdf" target="_blank" rel="noopener" title="6-Page Engineering Portfolio (PDF)" aria-label="Portfolio PDF">
+              <svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M12 18v-6m-3 3 3 3 3-3"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Right Biography Column -->
+      <div class="bio-col">
+        <h1><span data-en>About Me</span><span data-zh>个人简介</span></h1>
+
+        <p class="bio-text" data-en>
+          I am a senior undergraduate in <strong>Electronics and Computer Engineering</strong> at <strong>Shenzhen MSU-BIT University</strong> (with an exchange semester at <strong>Beijing Institute of Technology</strong>). My research and engineering work focuses on closing the loop between physical robot mechanics, real-time compliant force control, and latency-bounded edge perception.
+        </p>
+        <p class="bio-text" data-en>
+          Across internships at the <strong>Ningbo Institute of Digital Twin (EIT)</strong> and <strong>Shenzhen InnoX</strong>, as well as leading SMBU's <strong>RoboMaster</strong> team, I have built 250 Hz 7-DoF ROS2/C++17 force-controlled manipulation stacks, 42.04 kg tracked mobile robot DFM assemblies, mixed-precision TPU vision pipelines, and causal temporal gating models for human-robot interaction.
+        </p>
+
+        <p class="bio-text" data-zh>
+          我是<strong>深圳北理莫斯科大学（SMBU）</strong>电子与计算机工程专业大四本科生（含<strong>北京理工大学</strong> 985 联合培养交换经历）。我的研究与工程实践致力于打通“机器人本体结构约束 × 高频实时柔顺力控 × 低延迟端侧感知”的物理闭环。
+        </p>
+        <p class="bio-text" data-zh>
+          在<strong>宁波数字孪生（东方理工）研究院</strong>、<strong>深圳科创学院（InnoX·元动创新）</strong>实习及担任深北莫 <strong>RoboMaster 战队队长</strong>期间，我主导并完成了 250 Hz 七自由度 ROS2/C++17 恒力打磨控制栈、42.04 kg 履带洗车机器人整机 DFM 重构、算能 TPU 混合精度量化排障，以及面向人机交互的连续情感时序门控模型。
+        </p>
+
+        <div class="hero-cta-row">
+          <a class="hero-btn hero-btn-emerald" href="assets/files/Chengzhen_Zhang_Portfolio.pdf" target="_blank" rel="noopener">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M12 17V3m0 14-4-4m4 4 4-4M4 21h16"/></svg>
+            <span data-en>Engineering Portfolio (6-Page PDF)</span><span data-zh>下载 6 页图文作品集 (PDF)</span>
+          </a>
+          <a class="hero-btn hero-btn-ghost" href="#projects">
+            <span data-en>Explore 7 Robot Systems ↓</span><span data-zh>浏览 7 项代表系统 ↓</span>
+          </a>
+        </div>
+
+        <div class="bio-subgrid">
+          <div>
+            <h3><span data-en>Research Interests</span><span data-zh>研究方向</span></h3>
+            <ul class="interest-list" data-en>
+              <li>7-DoF Force &amp; Admittance Manipulation</li>
+              <li>Embodied Robotics &amp; Sim-to-Real Transfer</li>
+              <li>Mechanical CAD, DFM &amp; Mobile Platforms</li>
+              <li>Edge Quantization &amp; Multimodal HRI</li>
+            </ul>
+            <ul class="interest-list" data-zh>
+              <li>7 自由度机械臂柔顺力控与操作</li>
+              <li>具身智能与 Sim-to-Real 虚实迁移</li>
+              <li>机器人整机机械设计、DFM 与移动底盘</li>
+              <li>端侧模型量化推理与多模态人机交互</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3><span data-en>Education</span><span data-zh>教育经历</span></h3>
+            <ul class="edu-mini-list">
+              <li class="edu-mini-item">
+                <svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5"/></svg>
+                <div>
+                  <div class="edu-mini-title">B.Eng. in Electronics &amp; Computer Engineering, 2023–2027</div>
+                  <div class="edu-mini-inst">Shenzhen MSU-BIT University · GPA 3.69/4.0 · IELTS 7.0</div>
+                </div>
+              </li>
+              <li class="edu-mini-item">
+                <svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5"/></svg>
+                <div>
+                  <div class="edu-mini-title">985 Joint-Training Exchange Student, 2024–2025</div>
+                  <div class="edu-mini-inst">Beijing Institute of Technology · Outstanding Student Leader</div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills & Coursework (HugoBlox blox-resume-skills) -->
+  <section class="hbb-section" id="skills">
+    <div class="sec-heading-wrap">
+      <h2 class="sec-heading"><span data-en>Technical Stack &amp; Core Coursework</span><span data-zh>技术栈与核心课程</span></h2>
+      <p class="sec-subtitle"><span data-en>Full-stack capability across mechanical CAD, real-time C++/ROS2 control, and embedded AI</span><span data-zh>横跨机械本体 CAD/DFM、C++17/ROS2 高频力控与嵌入式边缘 AI 部署</span></p>
+    </div>
+
+    <div class="skills-grid">
+      <div>
+        <h3 class="skills-col-title"><span data-en>Robotics &amp; Engineering Skills</span><span data-zh>机器人与工程技术栈</span></h3>
+
+        <div class="skill-row">
+          <div class="skill-icon">
+            <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48 2.83-2.83"/></svg>
+          </div>
+          <div>
+            <div class="skill-label">ROBOTICS &amp; REAL-TIME CONTROL</div>
+            <div class="skill-desc">ROS2 Humble, MoveIt2, ros2_control (250 Hz), Admittance &amp; Kalman Force Estimation, WDLS IK, MIT 5-Param Actuators</div>
+          </div>
+        </div>
+
+        <div class="skill-row">
+          <div class="skill-icon">
+            <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          </div>
+          <div>
+            <div class="skill-label">MECHANICAL DESIGN &amp; SIM-TO-REAL</div>
+            <div class="skill-desc">SolidWorks (Full-Assembly CAD, DFM &amp; BOM), Isaac Sim, Gazebo URDF Alignment, ANSYS FLUENT, Hand-Eye Calibration</div>
+          </div>
+        </div>
+
+        <div class="skill-row">
+          <div class="skill-icon">
+            <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M9 1v3m6-3v3M9 20v3m6-3v3M20 9h3m-3 6h3M1 9h3m-3 6h3"/></svg>
+          </div>
+          <div>
+            <div class="skill-label">EDGE AI &amp; EMBEDDED PLATFORMS</div>
+            <div class="skill-desc">PyTorch, ONNX Runtime, TPU-MLIR (INT8/FP32 Mixed Quantization), OpenVINO, Sophgo BM1684X / SG2002, RDK X5, ESP32-S3</div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="skills-col-title"><span data-en>Academic Foundation &amp; Highlights</span><span data-zh>学术基础与高分主干课</span></h3>
+
+        <div class="skill-row">
+          <div class="skill-icon">
+            <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          </div>
+          <div>
+            <div class="skill-label">UPPER-DIVISION AI &amp; SYSTEMS COURSEWORK</div>
+            <div class="skill-desc">Programming Methods &amp; Practice (<strong>98</strong>), Data Science &amp; Big Data (<strong>95</strong>), NLP &amp; Large Language Models (<strong>94</strong>), Machine Learning (<strong>91</strong>), Parallel &amp; Distributed Programming (<strong>87</strong>)</div>
+          </div>
+        </div>
+
+        <div class="skill-row">
+          <div class="skill-icon">
+            <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <div>
+            <div class="skill-label">PROGRAMMING &amp; VERIFICATION</div>
+            <div class="skill-desc">Modern C++ (C++17 Unit-Tested Control Modules), Python, Linux, Git, Temporal Sequence &amp; State-Space Modeling</div>
+          </div>
+        </div>
+
+        <div class="skill-row">
+          <div class="skill-icon">
+            <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <div>
+            <div class="skill-label">LANGUAGES &amp; LEADERSHIP</div>
+            <div class="skill-desc">Mandarin (Native), English (<strong>IELTS Academic 7.0</strong>) · RoboMaster Team Captain · CCTV-2 Finance Feature (May 2025)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience & Education Timeline (HugoBlox blox-resume-experience) -->
+  <section class="hbb-section alt" id="experience">
+    <div class="sec-heading-wrap">
+      <h2 class="sec-heading"><span data-en>Research &amp; Engineering Experience</span><span data-zh>科研与工程实习履历</span></h2>
+    </div>
+
+    <div class="timeline-wrap">
+      <ol class="timeline">
+        <li class="timeline-item">
+          <span class="timeline-node">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M9 3h6l1 4h4v13H4V7h4l1-4z"/></svg>
+          </span>
+          <div class="tl-header">
+            <h3 class="tl-role"><span data-en>Lead Undergraduate Researcher — Affective &amp; Multimodal HRI</span><span data-zh>本科课题负责人 — 人机交互连续情感估计与时序门控</span></h3>
+            <span class="tl-date">Oct 2026 – Present</span>
+          </div>
+          <div class="tl-org">Shenzhen MSU-BIT University (Advisor: Prof. Jianbo Zheng)</div>
+          <p class="tl-desc" data-en>Designed causal AdaptiveSES and MultiChannelGate temporal modules over 22-dim facial kinematics, cutting holdout ID MAE by 48.7% (0.0193 → 0.0099) and improving cross-subject MAE on K-EmoCon (21 subjects) and BIRAFFE2 (102 subjects) from 0.688 to 0.635.</p>
+          <p class="tl-desc" data-zh>提取 22 维面部几何运动特征并提出 AdaptiveSES 与 MultiChannelGate 因果门控模块，留出集 ID MAE 降低 48.7%（0.0193 → 0.0099），在 K-EmoCon（21 人）与 BIRAFFE2（102 人）跨库验证中将误差从 0.688 降至 0.635。</p>
+        </li>
+
+        <li class="timeline-item">
+          <span class="timeline-node">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+          </span>
+          <div class="tl-header">
+            <h3 class="tl-role"><span data-en>Research Intern — 7-DoF Force-Controlled Robotic Grinding</span><span data-zh>科研实习生 — 7 自由度机械臂恒力打磨与实时力控</span></h3>
+            <span class="tl-date">Jul 2026 – Sep 2026</span>
+          </div>
+          <div class="tl-org">Ningbo Institute of Digital Twin (Eastern Institute of Technology, Ningbo)</div>
+          <p class="tl-desc" data-en>Developed a 250 Hz ROS2 Humble / MoveIt2 / ros2_control constant-force grinding stack in C++17: sequential two-axis Kalman force estimator (&lt;0.1 N error @ 10 N), outer admittance loop (Ki = 0.001), WDLS singularity-robust IK (736× Δq reduction), MIT 5-param motor interface, and Isaac Sim-to-Real transfer.</p>
+          <p class="tl-desc" data-zh>在 C++17 / ROS2 Humble / MoveIt2 / ros2_control 下构建 250 Hz 七自由度恒力打磨栈：实现两轴序列卡尔曼外力估计（&lt;0.1 N @ 10 N）、导纳外环（Ki = 0.001）、WDLS 奇异鲁棒逆解（736× Δq 收敛）及 Isaac Sim 虚实切换与手眼标定。</p>
+        </li>
+
+        <li class="timeline-item">
+          <span class="timeline-node">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+          </span>
+          <div class="tl-header">
+            <h3 class="tl-role"><span data-en>Robotics R&amp;D Intern &amp; Systems Engineer</span><span data-zh>机器人研发实习生兼系统工程师（具身洗车机器人）</span></h3>
+            <span class="tl-date">Mar – Jun &amp; Sep – Nov 2026</span>
+          </div>
+          <div class="tl-org">Shenzhen InnoX · Yuandong Innovation (深圳科创学院 · 元动创新)</div>
+          <p class="tl-desc" data-en>Redesigned a stalled omni-caster base into a 400 mm dual-drive tracked chassis integrating RDK X5, RPLIDAR-C1, internal drag-chain plumbing, and 24V foam-water control; verified 42.04 kg tipping stability (29.5 N critical load) and delivered ~10k RMB DFM/BOM packages.</p>
+          <p class="tl-desc" data-zh>将卡地沟的早期全向轮样机重构为 400 mm 双驱履带底盘，集成 RDK X5、RPLIDAR-C1、内置防溅拖链与 24V 水泡电磁回路，完成 42.04 kg 防倾覆校验（29.5 N 临界侧向力）及万元级样机 DFM/BOM 交付。</p>
+        </li>
+
+        <li class="timeline-item">
+          <span class="timeline-node">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4.5L18.5 21 12 16.5 5.5 21l2-7.5L2 9h7z"/></svg>
+          </span>
+          <div class="tl-header">
+            <h3 class="tl-role"><span data-en>Team Captain &amp; Mechanical Lead</span><span data-zh>战队队长兼机械组负责人</span></h3>
+            <span class="tl-date">Jan 2024 – Apr 2026</span>
+          </div>
+          <div class="tl-org">SMBU PolarBear RoboMaster Robotics Team</div>
+          <p class="tl-desc" data-en>Engineered 4 custom SolidWorks robots, aligned physical CAD offsets with ROS2/Gazebo URDF (pb2025_robot_description), co-invented Granted Patent CN 120540325 B (&lt;10 cm tracking error), and won RMUL National 2nd (2024) &amp; 3rd (2026) Prizes.</p>
+          <p class="tl-desc" data-zh>主导 4 台竞赛机器人 SolidWorks 整机研发与 ROS2/Gazebo URDF 物理偏置对齐，合作获授权发明专利 CN 120540325 B（&lt;10 cm 弯道跟踪误差），率队获全国高校联赛二等奖（2024）与三等奖（2026）。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Patents, Research & Open-Source Outputs (HugoBlox Citation View) -->
+  <section class="hbb-section" id="publications">
+    <div class="sec-heading-wrap">
+      <h2 class="sec-heading"><span data-en>Patents &amp; Research Outputs</span><span data-zh>发明专利与开源科研成果</span></h2>
+      <p class="sec-subtitle"><span data-en>Granted/pending invention patents, ongoing research, and open-source robotics software</span><span data-zh>已授权及实审二通发明专利、在研学术课题与开源代码仓库</span></p>
+    </div>
+
+    <div class="citation-list">
+      <div class="citation-item">
+        <div class="cit-icon">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg>
+        </div>
+        <div>
+          <div class="cit-text">
+            <span class="cit-title">Curvature-Adaptive Dual-PID Path Tracking Framework &amp; Steering Actuator Integration for Omnidirectional Mobile Robots</span>.<br />
+            China National Intellectual Property Administration (CNIPA), <strong>Granted Invention Patent CN 120540325 B</strong> (ZL 2025 1 1016236.9, 3rd Inventor; Authorized Oct 17, 2025). <span class="cit-venue">Verified &lt;10 cm corner-tracking error on RMUL sentry hardware.</span>
+          </div>
+          <div class="hb-attachments">
+            <button type="button" class="hb-pill" data-open-proj="robomaster">Project Details</button>
+            <a class="hb-pill" href="assets/files/Chengzhen_Zhang_Portfolio.pdf#page=5" target="_blank" rel="noopener">Portfolio Slide 05</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="citation-item">
+        <div class="cit-icon">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+        </div>
+        <div>
+          <div class="cit-text">
+            <span class="cit-title">Vision-Guided Shore-Based Drowning Rescue &amp; Multi-Stage Friction-Wheel Ballistic Launch System</span>.<br />
+            CNIPA <strong>Invention Patent Application CN 202611392309.9</strong> (2nd Inventor &amp; Student Project Lead; Under Substantive Examination OA2, Nov 2026). <span class="cit-venue">92.0% pool tracking accuracy (n = 100 videos) &amp; 0.34 m mean buoy drop error.</span>
+          </div>
+          <div class="hb-attachments">
+            <button type="button" class="hb-pill" data-open-proj="drowning">Project Details</button>
+            <a class="hb-pill" href="assets/files/Chengzhen_Zhang_Portfolio.pdf#page=3" target="_blank" rel="noopener">Portfolio Slide 03</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="citation-item">
+        <div class="cit-icon">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        </div>
+        <div>
+          <div class="cit-text">
+            <strong>Chengzhen Zhang</strong> (First Author), et al. (2025). <span class="cit-title">CT3D-PartSeg: Automated Text-to-Editable Part-Level 3D Industrial Mesh Generation via Orthogonal Rendering and Ray-Cast Union Voting</span>. <span class="cit-venue">2025 Tianyuan Cup Intelligent Industrial Software Competition (AI Track), National Third Prize.</span>
+          </div>
+          <div class="hb-attachments">
+            <a class="hb-pill" href="https://github.com/billyzcccz/CT3D-PartSeg" target="_blank" rel="noopener">Code (GitHub)</a>
+            <button type="button" class="hb-pill" data-open-proj="ct3d">Architecture &amp; Demo</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="citation-item">
+        <div class="cit-icon">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect width="16" height="16" x="4" y="4" rx="2"/><path d="M9 9h6v6H9z"/></svg>
+        </div>
+        <div>
+          <div class="cit-text">
+            <strong>Chengzhen Zhang</strong> (Core Developer), et al. (2025). <span class="cit-title">EdgePosture: Layer-Wise ONNX INT8 Quantization Collapse Diagnostics and Mixed-Precision Recovery on Sophgo BM1684X / SG2002</span>. <span class="cit-venue">9th National College IC Innovation Competition, South China First Prize &amp; National Third Prize.</span>
+          </div>
+          <div class="hb-attachments">
+            <a class="hb-pill" href="https://github.com/billyzcccz/EdgePosture-AirBox-MaixCam" target="_blank" rel="noopener">Code (GitHub)</a>
+            <button type="button" class="hb-pill" data-open-proj="edgeposture">Quantization Analysis</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Selected Projects 3-Column Visual Grid (HugoBlox blox-collection + al-folio category filter) -->
+  <section class="hbb-section alt" id="projects">
+    <div class="sec-heading-wrap">
+      <h2 class="sec-heading"><span data-en>Selected Projects</span><span data-zh>代表性机器人与算法项目</span></h2>
+      <p class="sec-subtitle"><span data-en>Click any project card to inspect full methodology, CAD assemblies, and benchmark figures</span><span data-zh>点击任意项目卡片可打开完整技术路线、CAD 总装图与定量实验结果</span></p>
+    </div>
+
+    <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+      <button type="button" class="filter-btn active" data-filter="all"><span data-en>All (7)</span><span data-zh>全部 (7)</span></button>
+      <button type="button" class="filter-btn" data-filter="control"><span data-en>Control &amp; Sim2Real</span><span data-zh>力控与 Sim2Real</span></button>
+      <button type="button" class="filter-btn" data-filter="mech"><span data-en>Mechanical &amp; DFM</span><span data-zh>机械本体与 DFM</span></button>
+      <button type="button" class="filter-btn" data-filter="ai"><span data-en>Edge AI &amp; HRI</span><span data-zh>端侧量化与人机交互</span></button>
+    </div>
+
+    <div class="projects-grid">
+      <!-- Card 1: 7-DoF -->
+      <article class="proj-card" data-cat="control" data-proj="mercury" tabindex="0">
+        <div class="proj-thumb-wrap contain">
+          <img src="assets/images/mercury_7dof_cover.png" alt="250 Hz 7-DoF Force-Controlled Grinding Stack" loading="lazy" />
+        </div>
+        <div class="proj-cat">FORCE CONTROL · ROS2 C++17</div>
+        <h3 class="proj-card-title">
+          <span class="underline-sweep" data-en>7-DoF Constant-Force Grinding &amp; WDLS Control</span>
+          <span class="underline-sweep" data-zh>7 自由度机械臂恒力打磨与 WDLS 控制栈</span>
+          <span class="proj-arrow">↗</span>
+        </h3>
+        <p class="proj-excerpt" data-en>250 Hz ROS2 Humble / MoveIt2 stack with two-axis sequential Kalman force estimation (&lt;0.1 N @ 10 N), admittance control, WDLS singularity damping (736× Δq fix), and Isaac Sim switching.</p>
+        <p class="proj-excerpt" data-zh>250 Hz ROS2 Humble / MoveIt2 控制栈，集成两轴序列卡尔曼力估计（&lt;0.1 N @ 10 N）、导纳环与 WDLS 奇异抑制（736× 步长收敛）及 Isaac Sim 切换。</p>
+        <div class="proj-foot">
+          <span class="proj-metric-pill">250 Hz · 736× Δq</span>
+          <span>Jul – Sep 2026</span>
+        </div>
+      </article>
+
+      <!-- Card 2: Car-Wash DFM -->
+      <article class="proj-card" data-cat="mech" data-proj="carwash" tabindex="0">
+        <div class="proj-thumb-wrap">
+          <img src="assets/images/cw_field_garage.jpg" alt="Embodied Car-Wash Robot Underground Garage Trial" loading="lazy" />
+        </div>
+        <div class="proj-cat">MECHANICAL DFM · MOBILE ROBOT</div>
+        <h3 class="proj-card-title">
+          <span class="underline-sweep" data-en>Embodied Car-Wash Robot Tracked DFM</span>
+          <span class="underline-sweep" data-zh>具身洗车机器人双驱履带重构与 DFM</span>
+          <span class="proj-arrow">↗</span>
+        </h3>
+        <p class="proj-excerpt" data-en>Redesigned a 42.04 kg column robot onto a 400 mm dual-drive tracked base with RDK X5, RPLIDAR-C1, internal drag-chain plumbing, 29.5 N tipping verification, and ~10k RMB BOM.</p>
+        <p class="proj-excerpt" data-zh>重构 42.04 kg 双驱履带立柱底盘（400 mm 平台），集成 RDK X5、激光雷达与防溅内置拖链，完成 29.5 N 防倾覆仿真与万元级 BOM 车库实测。</p>
+        <div class="proj-foot">
+          <span class="proj-metric-pill">42.04 kg · 29.5 N</span>
+          <span>Mar – Nov 2026</span>
+        </div>
+      </article>
+
+      <!-- Card 3: HRI Temporal Gating -->
+      <article class="proj-card" data-cat="ai" data-proj="hri" tabindex="0">
+        <div class="proj-thumb-wrap contain">
+          <img src="assets/images/hri_benchmark_en.jpg" alt="Continuous Emotion State Estimation Benchmarks" loading="lazy" />
+        </div>
+        <div class="proj-cat">MULTIMODAL HRI · TEMPORAL AI</div>
+        <h3 class="proj-card-title">
+          <span class="underline-sweep" data-en>Continuous Emotion Gating for HRI</span>
+          <span class="underline-sweep" data-zh>人机交互连续情感估计与时序门控</span>
+          <span class="proj-arrow">↗</span>
+        </h3>
+        <p class="proj-excerpt" data-en>AdaptiveSES &amp; MultiChannelGate modules filtering transient facial twitches; cut holdout ID MAE by 48.7% (0.0099 vs. 0.0193 GRU) and lowered K-EmoCon / BIRAFFE2 MAE from 0.688 to 0.635.</p>
+        <p class="proj-excerpt" data-zh>提出 AdaptiveSES 与 MultiChannelGate 门控模块过滤微表情抖动，留出集 ID MAE 降低 48.7%（0.0099），K-EmoCon / BIRAFFE2 跨库误差降至 0.635。</p>
+        <div class="proj-foot">
+          <span class="proj-metric-pill">MAE −48.7%</span>
+          <span>Oct 2026 – Present</span>
+        </div>
+      </article>
+
+      <!-- Card 4: EdgePosture TPU -->
+      <article class="proj-card" data-cat="ai" data-proj="edgeposture" tabindex="0">
+        <div class="proj-thumb-wrap contain">
+          <img src="assets/images/ep_quant.jpg" alt="ONNX INT8 Quantization Collapse and Mixed-Precision Recovery" loading="lazy" />
+        </div>
+        <div class="proj-cat">EDGE TPU · INT8 QUANTIZATION</div>
+        <h3 class="proj-card-title">
+          <span class="underline-sweep" data-en>EdgePosture TPU INT8 Collapse Recovery</span>
+          <span class="underline-sweep" data-zh>算能 TPU INT8 量化崩溃溯源与恢复</span>
+          <span class="proj-arrow">↗</span>
+        </h3>
+        <p class="proj-excerpt" data-en>Traced 0.0% full-INT8 zero-detection failure on SG2002 / BM1684X to decoder sensitivity; mixed INT8/FP32 restored 100.0% recall while cutting CPU latency by 49% (85.2 → 43.4 ms).</p>
+        <p class="proj-excerpt" data-zh>逐层定位 SG2002 / BM1684X 全 INT8 量化 0.0% 崩溃根因至解码头，混合精度恢复 100.0% 召回率并缩短 49% CPU 延迟（85.2 → 43.4 ms）。</p>
+        <div class="proj-foot">
+          <span class="proj-metric-pill">100% Recall · 43.4 ms</span>
+          <span>9th IC Nat. 3rd</span>
+        </div>
+      </article>
+
+      <!-- Card 5: Drowning Rescue -->
+      <article class="proj-card" data-cat="mech" data-proj="drowning" tabindex="0">
+        <div class="proj-thumb-wrap">
+          <img src="assets/images/dr_launcher_real.jpg" alt="Vision-Guided Six-Wheel Lifebuoy Ballistic Launcher" loading="lazy" />
+        </div>
+        <div class="proj-cat">VISION &amp; MECHATRONICS · PATENT OA2</div>
+        <h3 class="proj-card-title">
+          <span class="underline-sweep" data-en>Vision-Guided Drowning Rescue Launcher</span>
+          <span class="underline-sweep" data-zh>视觉引导岸基溺水救援多级发射系统</span>
+          <span class="proj-arrow">↗</span>
+        </h3>
+        <p class="proj-excerpt" data-en>OpenVINO sliding-window swimmer tracking (83% → 92% accuracy across 100 pool videos) paired with +0.50 m safe-offset homography, cutting buoy landing error from 0.84 m to 0.34 m (~5 s).</p>
+        <p class="proj-excerpt" data-zh>OpenVINO 滑窗追踪将泳池识别率从 83% 提至 92%（100 段实测），单目单应性 +0.50 m 安全偏置将救生圈落点误差从 0.84 m 压至 0.34 m。</p>
+        <div class="proj-foot">
+          <span class="proj-metric-pill">0.34 m · 92.0%</span>
+          <span>CN 202611392309.9</span>
+        </div>
+      </article>
+
+      <!-- Card 6: RoboMaster -->
+      <article class="proj-card" data-cat="control" data-proj="robomaster" tabindex="0">
+        <div class="proj-thumb-wrap">
+          <img src="assets/images/rm_arena_cover.jpg" alt="RoboMaster Swerve Sentry and Omni Hero Robots in Arena" loading="lazy" />
+        </div>
+        <div class="proj-cat">SIM-TO-REAL · GRANTED PATENT</div>
+        <h3 class="proj-card-title">
+          <span class="underline-sweep" data-en>RoboMaster Custom Robots &amp; Sim2Real</span>
+          <span class="underline-sweep" data-zh>RoboMaster 四型整机设计与 Sim2Real</span>
+          <span class="proj-arrow">↗</span>
+        </h3>
+        <p class="proj-excerpt" data-en>Designed 4 competition robots in SolidWorks, mapped physical offsets to ROS2/Gazebo URDF, and co-invented curvature-adaptive dual-PID tracking (CN 120540325 B, &lt;10 cm error).</p>
+        <p class="proj-excerpt" data-zh>自主设计舵轮哨兵等 4 台整机并对齐 ROS2/Gazebo URDF 参数，合作发明曲率自适应双 PID 跟踪专利（CN 120540325 B，&lt;10 cm 误差）。</p>
+        <div class="proj-foot">
+          <span class="proj-metric-pill">CN 120540325 B</span>
+          <span>RMUL 2nd &amp; 3rd</span>
+        </div>
+      </article>
+
+      <!-- Card 7: CT3D & sEMG -->
+      <article class="proj-card" data-cat="ai" data-proj="ct3d" tabindex="0">
+        <div class="proj-thumb-wrap">
+          <img src="assets/images/ct3d_webui_cover.jpg" alt="CT3D-PartSeg Text-to-Editable 3D Industrial Generation" loading="lazy" />
+        </div>
+        <div class="proj-cat">3D GEOMETRY · WEARABLE HARDWARE</div>
+        <h3 class="proj-card-title">
+          <span class="underline-sweep" data-en>CT3D Part-Level 3D Pipeline &amp; sEMG Band</span>
+          <span class="underline-sweep" data-zh>CT3D 组件级三维生成 &amp; 柔性肌电手环</span>
+          <span class="proj-arrow">↗</span>
+        </h3>
+        <p class="proj-excerpt" data-en>First-author text-to-part 3D GLB pipeline via Hunyuan3D-2.1, YOLOv11-seg &amp; 3D ray-cast union voting (Tianyuan Nat. 3rd), plus a 120h flexible-FPC ESP32-S3 sEMG gesture wristband.</p>
+        <p class="proj-excerpt" data-zh>一作构建基于三维射线反投影投票的组件级 .glb 生成流水线（天元杯国三），以及 120 小时极客冲刺研发的 ESP32-S3 柔性 FPC 肌电手环。</p>
+        <div class="proj-foot">
+          <span class="proj-metric-pill">mAP50 ~0.68</span>
+          <span>Tianyuan Nat. 3rd</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Honors Section -->
+  <section class="hbb-section" id="honors">
+    <div class="sec-heading-wrap">
+      <h2 class="sec-heading"><span data-en>Selected Honors &amp; Awards</span><span data-zh>代表性竞赛奖项与荣誉</span></h2>
+    </div>
+
+    <div class="honors-wrap">
+      <div class="honor-box">
+        <span class="honor-yr">2025.10</span>
+        <div><strong>Granted Invention Patent CN 120540325 B</strong> · 3rd Inventor (Authorized by CNIPA)</div>
+      </div>
+      <div class="honor-box">
+        <span class="honor-yr">2025.08</span>
+        <div><strong>9th National College IC Innovation Competition</strong> · National 3rd Prize &amp; South China 1st Prize</div>
+      </div>
+      <div class="honor-box">
+        <span class="honor-yr">2024–26</span>
+        <div><strong>RoboMaster University League (RMUL)</strong> · 23rd Season 2nd Prize &amp; 25th Season 3rd Prize (Captain)</div>
+      </div>
+      <div class="honor-box">
+        <span class="honor-yr">2025.11</span>
+        <div><strong>2025 Tianyuan Cup Intelligent Industrial Software (AI Track)</strong> · National 3rd Prize (1st Author)</div>
+      </div>
+      <div class="honor-box">
+        <span class="honor-yr">2024.10</span>
+        <div><strong>2024 RAICOM Robotics Developer Competition</strong> · Guangdong 3rd Prize &amp; NECCS Cat-C 3rd Prize</div>
+      </div>
+      <div class="honor-box">
+        <span class="honor-yr">2023–26</span>
+        <div><strong>SMBU Academic Scholarship</strong> (3 consecutive years) · <strong>BIT Outstanding Student Leader</strong> · <strong>CCTV-2 Feature</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div>© 2026 Chengzhen Zhang (张城祯) · Shenzhen MSU-BIT University</div>
+    <div style="margin-top:6px;">
+      <a href="mailto:1120230544@smbu.edu.cn">1120230544@smbu.edu.cn</a> ·
+      <a href="https://github.com/billyzcccz" target="_blank" rel="noopener">GitHub (@billyzcccz)</a> ·
+      <a href="assets/files/Chengzhen_Zhang_Portfolio.pdf" target="_blank" rel="noopener">Portfolio PDF</a>
+    </div>
+  </footer>
+
+  <!-- Project Subpage Detail Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="artTitle">
+    <div class="article-modal">
+      <button type="button" class="modal-close" id="projectModalClose" aria-label="Close">×</button>
+      <div class="art-cat" id="artCat"></div>
+      <h2 class="art-title" id="artTitle"></h2>
+      <div class="art-meta" id="artMeta"></div>
+      <div class="hb-attachments" id="artLinks" style="margin-bottom:16px;"></div>
+      <ul class="art-bullets" id="artBullets"></ul>
+      <div class="art-gallery" id="artGallery"></div>
+    </div>
+  </div>
+
+  <!-- Search Modal (Ctrl+K) -->
+  <div class="modal-backdrop" id="searchModal" role="dialog" aria-modal="true" aria-label="Search site">
+    <div class="search-box">
+      <div class="search-input-row">
+        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="text" class="search-input" id="searchInput" placeholder="Search projects, ROS2, Kalman, INT8, patents, coursework..." autocomplete="off" />
+        <span class="search-kbd">ESC</span>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <!-- Fullscreen Image Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Zoomed image">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close">×</button>
+    <div style="display:flex;flex-direction:column;align-items:center;">
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-cap" id="lightboxCap"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
